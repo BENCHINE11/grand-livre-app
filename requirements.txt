@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+pyotp
+qrcode[pil]
+Pillow
+streamlit-authenticator
